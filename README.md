@@ -6,7 +6,7 @@
 Brecha is an original tabletop roleplaying system built around modular rules, customizable abilities, and consistency between interacting mechanics. The design separates mechanical behavior from aesthetic representation, so reusable components can be combined without requiring every thematic variation to introduce new rules.
 
 ## My contribution
-I design the rules, define dependencies among abilities, costs and affinities, analyze edge cases, balance interactions, and maintain consistent documentation. This is a systems-design project rather than a claim of conventional software engineering.
+I design the rules, define dependencies among abilities, costs and affinities, analyze edge cases, balance interactions, and maintain consistent documentation.
 
 ## Functional model
 | Element | Responsibility |
@@ -19,7 +19,7 @@ I design the rules, define dependencies among abilities, costs and affinities, a
 | Rule resolution | Establishes the order of evaluation when multiple conditions interact. |
 
 ## Illustrative design exercise
-A reusable ability requires a declared cost, a valid target, applicable prerequisites and an effect. Rather than duplicate the ability for different visual interpretations, expose aesthetic representation as a separate descriptive property. This example is a conceptual demonstration of the design approach, not an official Brecha rule or numerical balance table.
+A reusable ability requires a declared cost, a valid target, applicable prerequisites and an effect. Aesthetic representation is a separate descriptive property.
 
 ~~~json
 {"abilityId":"example-effect","requires":["validTarget"],"cost":{"resource":"example-resource","amount":2},"effect":{"type":"example-modifier","duration":"one-turn"},"presentation":"custom"}
@@ -42,5 +42,3 @@ A reusable ability requires a declared cost, a valid target, applicable prerequi
 4. Analyze combinations for unintended interactions and balancing risks.
 5. Document the rule in an accessible format and revise when contradictions emerge.
 
-## Repository scope
-This public case study describes system-design methods and includes a synthetic schema example. The full original rulebooks, private balance values and unpublished lore are not distributed here.
